@@ -1,15 +1,4 @@
 plugins {
-    id("com.android.application")
-    id("org.jetbrains.kotlin.android")
-}
-android {
-    namespace = "com.phakiso.aitrader"
-    compileSdk = 35
-    defaultConfig {
-        applicationId = "com.phakiso.aitrader"
-        minSdk = 26
-        targetSdk = 35
-        versionCode = 2
-        versionName = "2.0"
-    }
+    id("com.android.application") version "8.6.1" apply false
+    id("org.jetbrains.kotlin.android") version "2.0.21" apply false
 }
